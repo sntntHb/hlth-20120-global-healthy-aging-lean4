@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20120: Global Healthy Aging, Dependency Ratio Offset, and WHO Intrinsic Capacity-Environment Fit",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20120: Global Challenge of Healthy Aging (Browning et al., Front. Public Health 2025)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "healthy-aging",
+    "gerontology",
+    "public-health",
+    "hlth-20120"
+  ]
+}
