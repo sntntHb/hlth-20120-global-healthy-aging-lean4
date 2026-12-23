@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20120: Global Healthy Aging, Dependency Ratio Offset, and WHO Intrinsic Capacity-Environment Fit",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20120: Global Challenge of Healthy Aging (Browning et al., Front. Public Health 2025)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20120: Global Healthy Aging, Dependency Ratio Offset, and WHO Intrinsic Capacity-Environment Fit",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20120</strong> (Colette Browning, Marcia Ory, SangNam Ahn, and Shane Thomas, <em>Grand challenge: addressing the global challenge of healthy aging</em>, <em>Frontiers in Public Health</em>, 2025, DOI: 10.3389/fpubh.2025.1657102), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Global Healthy Aging, Dependency Ratio Offset, and WHO Intrinsic Capacity-Environment Fit</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>old_age_dependency_productivity_offset</code> (old age dependency productivity offset) establishes <code>E / W − E / (W + dW) = (E · dW) / (W · (W + dW)) ∧ E / (W + dW) &lt; E / W</code>; (2) <code>intrinsic_capacity_environment_fit</code> (intrinsic capacity environment fit) establishes <code>(C + dC) · (E + dE) − C · E = C · dE + E · dC + dC · dE ∧ C · dE + E · dC &lt; (C + dC) · (E + dE) − C · E</code>; (3) <code>chronic_care_preventive_cost_threshold</code> (chronic care preventive cost threshold) establishes <code>0 &lt; (h0 − h1) · cL − cP ↔ cP &lt; (h0 − h1) · cL</code>; (4) <code>global_aging_functional_ability_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · f0 i) &lt; finSum (fun i =&gt; N i · f1 i)</code>). A concrete exact-rational witness <code>global_healthy_aging_witness</code> over <code>RatQ</code> verifies <code>E = 30, W = 100, dW = 20</code> satisfying <code>E / W − E / (W + dW) = 1/20 ∧ E / (W + dW) &lt; E / W</code>.</p><p>All proofs are machine-checked in <code>GlobalHealthyAgingResolution.lean</code> (1,173 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20120-global-healthy-aging-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "gerontology",
     "public-health",
     "hlth-20120"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpubh.2025.1657102",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
